@@ -1,0 +1,1 @@
+Think of these as sub-gamemodes that define gameplay mechanics
