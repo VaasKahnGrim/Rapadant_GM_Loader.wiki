@@ -1,0 +1,1 @@
+libs/libraries are simple things used by modes. Similar to systems except they are much more simple and often are small things such as functions or module-like (things like mysql or networking to discord)
